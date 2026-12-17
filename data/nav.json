@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-17T00:59:46.255Z",
+  "generated": "2026-12-17T14:32:18.849Z",
   "funds": {
     "LU0996179007": {
       "nav": 531.41,
       "date": "2026-12-15",
-      "source": "yahoo(0P00012SJB.F)"
+      "source": "yahoo(LU0996179007.LU)"
     },
     "LU0996182563": {
       "nav": 414.82,
       "date": "2026-12-15",
-      "source": "yahoo(0P00012PP6.F)"
+      "source": "yahoo(LU0996182563.LU)"
     },
     "LU0996175948": {
       "nav": 237.33,
